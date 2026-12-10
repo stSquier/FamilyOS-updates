@@ -1,4 +1,4 @@
-ex169ycDtLBnLV451KfppYlufRPsEzf3wdYQdcb+R1QtZwHg9Bk3ITONDDuGVlw3rvjCiCSuXJe0CbFPdb1XAFXV9O2UTkDPnfmCEBqFrtCNQzzyPQs8boACDN2KyA4WQNY/hCOZhOR+6K+5gc/xMXjNlTVcKzBcSe9HWu6g5jsQRsYaB8zPCZG0moV0aB1rKOrgPniXODnzTi2qHFLIGGvYTvSaYwN0ZONNnygBtNqkwnicIZmWV2l6zaY3pMBhrrmwchjQ9OukXQar9dhgLYQnvtFmh0If8JuztF7bRmndfQ75H5mPthVGAHP2OAmWYkaxYD+fkFxLlGVYNQhjkvT3R850hQpgbkWolR0bJ8KFKF9RgF+SG8PD3CSAlZpbOS4QI4K3RUzu8ETi7tW2SOm6mkPLIH7CNJJa9UZgbA98SdhnuUBqd6IXVV0L1VKbBTe5Fx71JZBnrjL31t00JfzoJQN8Lg9hVf51mfEinHr7ZwG+M4eGWMIBOIFmmsp1
+EE2pge56Q1YyKvlW7KUD3SuEUNI71FLbA4hHA3Ge5MsG3inrtGmtZ0kOxESmcaS1Vi9O74G8Q145/J/CH9X1U9pSi68ZKHr7ZIUs3fRXF4S+r0QOwH3Wn5fm5I2FTJ5Le9XNM3QgU+qzIM6XJ11UOh9hyk2WVAXddjrucJSRihoYLdScUm5rSMasSxm/XKrLav+beyTTnjZyHoRHXg2yzS3QNuadBNhP3GzU+6D2ScLoaywN2EHP5mgzI9IhjQjuLZf3dzN33VamH5d4meo5hJxQWzChCRiEE1BavMhFrESJXlj929pG8TxbNU9z5UjN3wgV2U8x/BKErZJlAMaqcpyMblxuY55HWas9oVzaB6aEn9Ak45XquFq8TLL/Zns2SecogC76rGCq7b8/LdlHnUfQ1hlAWN/Z4tjST0+l+eWhAv3v5nCoJZFgFzRB7p/6jkoT8c5s58WmTU3arHa5hPAlcdUfnrMqQYgV0tw7b2YSMKcTccCqzCB2MkhfUqpX
 {
   "schemaVersion": 1,
   "repository": {
@@ -6,7 +6,7 @@ ex169ycDtLBnLV451KfppYlufRPsEzf3wdYQdcb+R1QtZwHg9Bk3ITONDDuGVlw3rvjCiCSuXJe0CbFP
     "name": "FamilyOS",
     "maintainer": "stSquier"
   },
-  "generatedAt": "2026-12-09T20:54:31.536094+00:00",
+  "generatedAt": "2026-12-10T18:00:05.941431+00:00",
   "providers": [
     {
       "id": "familyos",
@@ -14,17 +14,17 @@ ex169ycDtLBnLV451KfppYlufRPsEzf3wdYQdcb+R1QtZwHg9Bk3ITONDDuGVlw3rvjCiCSuXJe0CbFP
       "displayName": "FamilyOS",
       "url": "https://stsquier.github.io/FamilyOS-updates/repository.json",
       "ok": true,
-      "latestTag": "v0.5.3",
+      "latestTag": "v0.5.4",
       "releases": [
         {
-          "tag_name": "v0.5.3",
+          "tag_name": "v0.5.4",
           "assets": [
             {
-              "name": "FamilyOS-0.5.3.wgt",
-              "browser_download_url": "https://stsquier.github.io/FamilyOS-updates/FamilyOS-0.5.3.wgt",
-              "size": 12959573,
-              "digest": "sha256:43d4d83870ccf624f4d4f2cd2119a49aa4eeba7c8b29cf188d69cad13f4de904",
-              "package_version": "0.5.3",
+              "name": "FamilyOS-0.5.4.wgt",
+              "browser_download_url": "https://stsquier.github.io/FamilyOS-updates/FamilyOS-0.5.4.wgt",
+              "size": 12960723,
+              "digest": "sha256:cd70af481fb121c7a4b954b7dd2dc36ceb6bd2220a2cd09c4e695dc8cd4cc451",
+              "package_version": "0.5.4",
               "app_id": "FamilyOS01.Home",
               "package_id": "FamilyOS01",
               "required_version": "2.3"
