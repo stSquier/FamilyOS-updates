@@ -1,4 +1,4 @@
-oBRbZ5CONhxZ/fcyZyuS3vqYLLuS7WovK5GXIAD7IDZkl7atxYwkAbLQr7mZbVmhuDYlKna2OfPtqrWp9fOJdktWSq5/N694XUAbjNKCbQTDUKWXP1+EVjwMe9o1NEFi/cYwA0CzAwGoRUxuo6WfH1B5FSrn+N3ixrWlyMpflx4XvBTunVjWrgixV8LG20U/nvv6NGorKW9P8/jay1Fnw6fBVXvoeWmZ8HxfZz5pWYYLA0O0l7U86oQ8OpWnz/2S1rqQt2ZskWXdxCKzuO7+jIS4gKpSsvOnvyBGgfpRv5KQkZQPUdjjJO8zXauCeAAJZ2a0N7CTR5PdiCC3Y46u92nNH7rziFPp0ddTRnfw7g8ccCmX2ik1lfnX+lQE9VLRREibpadxArZmkvMThue3j6/JnugMA/uNfOsx78InvT/ZJ3YyKSQ/38Nl4R/4n5+6S0nWXDGu3CBCflQR8bPPX7I/0kk5DvpBhXzVnT7Eq+PvEIKesEsNtVOJ5AgLrmug
+IgV12oxQtkK3NHjhM42OlS83jcKktNpSldXWydwFm2geRMGIXR7afGCiJUXfi27Kxvfzci2RBRrWTkHHasO7qGSzJ7f/r8IGSfGLJWZtmwYC5nYGbt47EbO3i7IbrycpsT+LIuYlPCrV4z/S3LsZRmA8jpPg/iV2QIaxvk5GU/GmFRFyySCVcc8tP8lBSmERryBV4Wl7rXv9TUDm9CIb1YPwf8hHpxiHj7v5iLodZMoNewjPeJd7u48TROx3/moFFYYqx6/cZ5ARij0UJ0UIfWVoRFllC6saYaKpdy8yPr3W7eQu5D6rUXT22ZN1h6AOnniHqwS4i8xBQ2bDqV4szjs0TI/GmDgXRXNbsi4wJu/o+Y2FjFebA+LQAHsrVkhlMGagabBQ1hoATKhgul9L7//Yo+bfdzafexCF5JjWvSuborV0OY59kLQCuvp9scLYa3Qd1LI4KfOgEuT1Us3PMEvILNMacecbBc6LJTCF0tq51/3o7bh/hfOMS5/iyNyD
 {
   "schemaVersion": 1,
   "repository": {
@@ -6,7 +6,7 @@ oBRbZ5CONhxZ/fcyZyuS3vqYLLuS7WovK5GXIAD7IDZkl7atxYwkAbLQr7mZbVmhuDYlKna2OfPtqrWp
     "name": "FamilyOS",
     "maintainer": "stSquier"
   },
-  "generatedAt": "2026-12-16T15:36:18.044919+00:00",
+  "generatedAt": "2026-12-17T11:13:34.413293+00:00",
   "providers": [
     {
       "id": "familyos",
